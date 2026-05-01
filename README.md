@@ -1,11 +1,14 @@
+# Student
+Sirotko Bogdan 11bGroup
+
 # Overview
 
-It is public template of assignment `"labrabota 3"` for FPMI students
+It is public template of assignment `"labrabota 3"` for FPMI students. 
 
 # Usage
 
-Please, edit README and add some details, as instance **{add your last name, first name and group number}**.
+This repository is used to practice creating console apps in Repl.it**.
 
 # Building
 
-Please, import repository and use for repl.it project, which is defined in the assignment "labrabota 3".
+This project consists of some main parts: README.md, main.c and task.
